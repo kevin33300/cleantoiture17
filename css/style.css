@@ -897,6 +897,10 @@ a:focus, a:hover {
 .company-mission .mission-list li:last-child {
   margin-bottom: 0;
 }
+.company-mission .mission-list .container .img-fluid {
+  margin: auto;
+  max-height: 500px;
+}
 .company-mission ol.mission-list {
   list-style: decimal;
 }
